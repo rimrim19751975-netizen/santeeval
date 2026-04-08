@@ -1,0 +1,7 @@
+{
+  "name": "Système de Gestion de Formation - Santé Mauritanie",
+  "description": "Application de gestion des besoins en formation pour le Programme National d'Éducation Sanitaire de Mauritanie.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
